@@ -1,4 +1,4 @@
-This package is used for the **data integration layer** on a Shopware6 setup.
+This package is used for the **data integration layer** on a Magento2 setup.
 
 For a full Real Time User Experience (RTUX) project, the following dependencies apply:
 1. [framework layer](https://github.com/boxalino/rtux-magento2)
