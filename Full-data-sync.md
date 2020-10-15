@@ -4,6 +4,8 @@ This will allow for new products, new categories and new facet options to get sy
 The *Boxalino Exporter (Full)* must be executed *once/day*. The time of the execution has to be after your store data has been updated by the other 3rd party events. 
 > It requires to be configured with the Magento Indexer mode "Update on Save".
 
+### Scheduling the execution
+
 In your project crontab.xml, declare the run time (1/day);
 ```
 <group id="default">
@@ -19,4 +21,4 @@ In your project crontab.xml, declare the run time (1/day);
 
 The data synchronization can also be triggered with the use of a command line:
 
-php bin/magento indexer:reindex boxalino_exporter
+`php bin/magento indexer:reindex boxalino_exporter`
