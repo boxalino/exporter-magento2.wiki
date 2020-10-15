@@ -16,7 +16,7 @@ Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blo
 </group>
 ```
 
-### CLI Integration
+### CLI Run
 
 When using a server cronjob for the delta, the export logic will rely on the catalog_product_entity.updated_at field to identify latest changes in the products.
 
