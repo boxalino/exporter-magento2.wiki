@@ -14,3 +14,9 @@ In your project crontab.xml, declare the run time (1/day);
 ```
 
 > In case you plan on using both data indexes, there is a _timing_ restriction: the development data index must be updated at least 2 hours after the production index.
+
+### CLI run
+
+The data synchronization can also be triggered with the use of a command line:
+
+php bin/magento indexer:reindex boxalino_exporter
