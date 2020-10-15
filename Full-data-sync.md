@@ -1,0 +1,16 @@
+During a full data synchronization, the whole data index is being rewritten.
+This will allow for new products, new categories and new facet options to get synchronized in the SOLR index.
+
+The *Boxalino Exporter (Full)* must be executed *once/day*. The time of the execution has to be after your store data has been updated by the other 3rd party events. 
+> It requires to be configured with the Magento Indexer mode "Update on Save".
+
+In your project crontab.xml, declare the run time (1/day);
+```
+<group id="default">
+  <job name="boxalino_exporter" instance="Boxalino\Exporter\Model\Indexer\Full" method="executeFull">
+        <schedule>15 2 * * *</schedule>
+    </job>
+</group>
+```
+
+> In case you plan on using both data indexes, there is a _timing_ restriction: the development data index must be updated at least 2 hours after the production index.
