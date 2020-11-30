@@ -7,16 +7,6 @@ For a full Real Time User Experience (RTUX) project, the following dependencies 
 
 In order to have a Magento2 Boxalino deployment, a full data synchronization is required in order to create the data index for the configured account.
 
-## Prerequisites 
-
-Before you are able to run the exporter commands, the following dependencies must be confirmed:
-1. ProductComponentInterface (handles products data export logic)
-2. OrderComponentInterface (handles customer data export logic)
-3. CustomerComponentInterface (handles transactions data export logic)
-
-(the defaults are used, as declared in the [exporter-magento2 di.xml](https://github.com/boxalino/exporter-magento2/blob/master/etc/di.xml) )
-
-
 ## Requirements
 1. The full data export has to run **daily**.
 (more information on the [Full data sync wiki](https://github.com/boxalino/exporter-magento2/wiki/Delta-data-sync) )
@@ -28,4 +18,13 @@ Before you are able to run the exporter commands, the following dependencies mus
 1. redeclare the dependency for the [ProductExporterResourceInterface](https://github.com/boxalino/exporter-magento2/blob/master/etc/di.xml#L8)
 2. update the [**public function getStockInformation() : array**](https://github.com/boxalino/exporter-magento2/blob/master/Model/ResourceModel/Component/Product.php#L465)
 
+
+## Prerequisites 
+
+Before you are able to run the exporter commands, the following dependencies must be confirmed:
+1. ProductComponentInterface (handles products data export logic)
+2. OrderComponentInterface (handles customer data export logic)
+3. CustomerComponentInterface (handles transactions data export logic)
+
+(the defaults are used, as declared in the [exporter-magento2 di.xml](https://github.com/boxalino/exporter-magento2/blob/master/etc/di.xml) )
 
