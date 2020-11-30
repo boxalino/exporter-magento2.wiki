@@ -32,3 +32,9 @@ The transactions export is handled by the [TransactionExporterInterface](https:/
 3. _Properties to include in export_
 4. _Properties to exclude from export_
 5. _Mode_ : **use Full (historical) mode for a 1st data export**. Once there is a confirmation that the full transactions history is loaded in the client`s BigQuery dataset - _set to Incremental (last 30 days)_
+
+#### Advanced tab
+1. _Publish configuration changes automatically_ : this option is enabled by default; this is relevant in case there are new product attributes added as it will not stop the exporter.
+2. _DI Response Wait Time_ (s) : by default it is set to 300(s) but this **must be updated per your projects needs**. It represents the time (seconds) for how long the connection to the DI (exporter endpoint) is open. Recommended values: 60 (for delta), 300 (for full).
+3. _Local Temporary Archive Path_ : 	
+If set, the exported archive will be temporary stored in that path; If empty, the archive will be created in the directory PHP stores temporary files by default. You can find out which one is it via sys_get_temp_dir()
