@@ -9,9 +9,12 @@ The *Boxalino Exporter (Full)* must be executed *once/day*. The time of the exec
 In your project crontab.xml, declare the run time (1/day);
 ```
 <group id="default">
+<!-- FULL DATA SYNCHRONIZATION (cron) -->
+
+  <!-- the Boxalino Exporter (full data sync) is run daily; set a time when the products are updated by 3rd party processes -->
   <job name="boxalino_exporter" instance="Boxalino\Exporter\Model\Indexer\Full" method="executeFull">
-        <schedule>15 2 * * *</schedule>
-    </job>
+     <schedule>0 3 * * *</schedule>
+  </job>
 </group>
 ```
 
