@@ -10,7 +10,25 @@ Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blo
 
 ```
 <group id="default">
-  <job name="boxalino_exporter_delta" instance="Boxalino\Exporter\Model\Indexer\Delta" method="execute">
+  <!-- M V I E W  -->
+        <!-- to be used when Boxalino Exporter Delta is in mode "Update by Schedule" -->
+        <job name="boxalino_exporter_mview_update" instance="Boxalino\Exporter\Model\Indexer\Delta\Mview" method="update">
+            <schedule>*/30 6-23 * * *</schedule>
+        </job>
+        <!-- the mview log must be cleared before the full data sync daily run -->
+        <job name="boxalino_exporter_mview_clear" instance="Boxalino\Exporter\Model\Indexer\Delta\Mview" method="clearChangeLog">
+            <schedule>0 3 * * *</schedule>
+        </job>
+</group>
+```
+
+### CRONTAB Integration
+For the crontab integration, set the Magento Indexer mode to **"Update on Save"**.
+Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) in your project with the required time-frame:
+
+```
+<group id="default">
+   <job name="boxalino_exporter_delta" instance="Boxalino\Exporter\Model\Indexer\Delta" method="executeFull">
       <schedule>*/30 7-23 * * *</schedule>
   </job>
 </group>
