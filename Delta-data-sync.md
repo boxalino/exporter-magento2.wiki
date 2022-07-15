@@ -5,6 +5,8 @@ The Boxalino Delta Exporter can be executed as often **as every 25 min**.
 Beware, there should be **no delta exports for the 2 hours after a full data export**.
 
 ### MVIEW Integration
+
+> Follow the official Magento2 documentation on MVIEW indexing mode https://developer.adobe.com/commerce/php/development/components/indexing/#mview
 For the MVIEW integration, set the Magento Indexer mode to **"Update by Schedule"**.
 Create a [crontab.xml](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/crontab.xml) in your project with the required time-frame:
 
