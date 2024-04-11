@@ -1,4 +1,12 @@
-This package is used for the **data integration layer** on a Magento2 setup.
+# DEPRECATED
+## Notice
+The Data Exporter Layer is replaced by the Data Integration Layer.
+For integrations to come, please use the DI plugin: https://github.com/boxalino/data-integration-magento2
+
+>Get in touch with Boxalino for migrations from Data Exporter to Data Integration.
+
+
+This package is used for the **data exporter layer** on a Magento2 setup.
 
 For a full Real Time User Experience (RTUX) project, the following dependencies apply:
 1. [framework layer](https://github.com/boxalino/rtux-magento2)
